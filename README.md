@@ -88,9 +88,20 @@ SML_exp/
 │   └── plots.py      # all figures
 ├── results/          # results.csv, results_extension.csv, figures/
 └── presentation/
-    ├── build_pptx.py # generates the deck from results + figures
-    └── Week8_Supply_Chain_Poisoning.pptx
+    ├── build_pptx.py                   # generates the vision deck from results + figures
+    ├── Week8_Supply_Chain_Poisoning.pptx
+    ├── create_seminar_deck.py          # companion LLM "LangSwitch" deck generator
+    └── langswitch_poisoning_seminar.pptx
 ```
+
+## Companion LLM experiment
+
+The same Week 8 seminar has a language-model counterpart by George Jammal —
+a suffix-conditioned **Arabic language-switch** backdoor (`<SOFYANGEORGE>` trigger)
+on OLMo-2, Llama-3.2 and Gemma-3, measured with the same CA / ASR / NTA metrics:
+[github.com/georgejammal/poisoning](https://github.com/georgejammal/poisoning).
+Its slide deck is included here as `presentation/langswitch_poisoning_seminar.pptx`,
+rebuildable with `python presentation/create_seminar_deck.py`.
 
 ## Configuration knobs
 
