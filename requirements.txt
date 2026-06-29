@@ -1,0 +1,10 @@
+# Core deep-learning stack
+torch>=2.0
+torchvision>=0.15
+transformers>=4.40
+# Numerics & plotting
+numpy>=1.24
+matplotlib>=3.7
+pillow>=9.0
+# Presentation generation
+python-pptx>=0.6.23
